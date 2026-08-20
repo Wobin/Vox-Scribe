@@ -8,6 +8,5 @@ return {
 			mod_localization = "Vox Scribe/scripts/mods/Vox Scribe/Vox Scribe_localization",
 		})
 	end,
-	version = "1.0",
 	packages = {},
 }

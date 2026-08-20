@@ -2,12 +2,11 @@
 Name: Vox Scribe
 Author: Wobin
 Date: 11/06/2026
-Version: 1.0
 Repository: https://github.com/Wobin/Vox-Scribe
 --]]
 
 local mod = get_mod("Vox Scribe")
-mod.version = "1.0"
+mod.version = mod.get_metadata and mod:get_metadata("version") or "unknown"
 
 local math_index_wrapper = math.index_wrapper
 

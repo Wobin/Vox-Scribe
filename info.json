@@ -1,0 +1,17 @@
+{
+	"name": "Vox Scribe",
+	"description": "Click a chat line to copy its text to your clipboard.",
+	"version": "1.0",
+	"author": "Wobin",
+	"homepage": "https://www.nexusmods.com/warhammer40kdarktide/mods/905",
+	"source": "https://github.com/Wobin/Vox-Scribe",
+	"funding": {
+		"kofi": "https://ko-fi.com/wobin_dwonderdog"
+	},
+	"nexusId": "905",
+	"order": {
+		"require": [],
+		"this_after": [],
+		"this_before": []
+	}
+}
